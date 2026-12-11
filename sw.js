@@ -1,4 +1,4 @@
-const CACHE_NAME = 'would-you-rather-v3';
+const CACHE_NAME = 'would-you-rather-v4';
 const ASSETS = [
   '/would-you-rather/',
   '/would-you-rather/index.html',
