@@ -1,4 +1,4 @@
-const CACHE_NAME = 'would-you-rather-v5-bridge225-storycard';
+const CACHE_NAME = 'would-you-rather-v5-bridge225-storycard-viral1';
 const ASSETS = [
   '/would-you-rather/',
   '/would-you-rather/index.html',
